@@ -1,5 +1,4 @@
-NB: Mostly written up
-* Load latest 100 items of modqueue
+* Load all links from modqueue
 * Scan for posts that meet all of the following:
   - No flair
   - Not approved
@@ -7,9 +6,9 @@ NB: Mostly written up
   - No comment from a mod
   - No reports
   - >1 hour old
-* Leave a distinguished comment
-* Save link ID to database
-* Clean-up links from database when any of the following are met:
+* Leave a distinguished comment (todo)
+* Save link ID to database (todo)
+* Clean-up links from database when any of the following are met: (todo)
   - Flaired
   - Approved/Removed/Spammed/Deleted
-* For cleaned-up links, remove comments from /u/AskScienceModerator containing "flair"
+* For cleaned-up links, remove comments from /u/AskScienceModerator containing "flair" (todo)
