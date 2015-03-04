@@ -7,6 +7,7 @@
   - No reports
   - >1 hour old
 * Leave a distinguished comment (todo)
+  - Users can reply to the comment with their flair choice
 * Save link ID to database (todo)
 * Clean-up links from database when any of the following are met: (todo)
   - Flaired
